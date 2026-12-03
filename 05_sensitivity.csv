@@ -1,0 +1,5 @@
+start_year,end_year,countries,down_on_both,territory_only,not_down,no_growth
+2000,2022,116,22,10,82,2
+2005,2019,117,26,8,81,2
+2005,2022,117,29,7,78,3
+2010,2022,117,29,9,75,4
